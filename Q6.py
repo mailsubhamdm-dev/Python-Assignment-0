@@ -1,0 +1,6 @@
+name=input("Enter name:")
+age=input("Enter age:")
+dob=input("Enter Date of Birth:")
+print("Name:",name)
+print("Age:",age)
+print("Date of Birth:",dob)
